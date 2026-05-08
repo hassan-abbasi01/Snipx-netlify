@@ -35,3 +35,8 @@ backend/uploads/
 # OS/editor artifacts
 .DS_Store
 Thumbs.db
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
